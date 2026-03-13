@@ -40,9 +40,9 @@ A Python-based voice assistant that performs various tasks including setting rem
 - Microphone and speakers
 - Internet connection
 
-### Step 1: Clone and Setup
+### Step 1: Clone the repositary
 ```bash
-cd c:\Users\Deeipka\Desktop\voiceassistant
+git clone https://github.com/deepikaselvaraj5106-coder/Voice-activated-personal-assistant
 ```
 
 ### Step 2: Create Virtual Environment (Recommended)
@@ -206,3 +206,4 @@ Feel free to extend this project with additional features or improvements!
 ---
 
 **Enjoy your personal voice assistant!** 🎉
+
